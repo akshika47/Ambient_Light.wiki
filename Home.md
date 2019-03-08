@@ -14,6 +14,6 @@ This is the basic guide on how to create your own wifi controlled ambient light.
 * [Neo-pixels rings](https://www.amazon.co.uk/d/Computer-Motherboards/Adafruit-RGB-Neopixel-LED-Ring/B00KAE3R1U/)
 * [Lithium polymer batteries](https://www.amazon.co.uk/Lithium-Polymer-Battery-JST-connection/dp/B07DM49L6P/)
 * [EPS8266 chip](https://www.amazon.co.uk/Makerfire-NodeMcu-Development-ESP8266-Compatible/dp/B071S8MWTY/)
-* Switch(optionals
+* Switch(optional)
 
 ### 3.  Steps
